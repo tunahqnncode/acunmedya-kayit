@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/* Logodaki renkler. Tailwind'de bg-sari, bg-mercan, bg-mavi diye kullanılır. */
+@theme {
+  --font-sans: "Jost Variable", sans-serif;
+  --color-sari: #fff280;
+  --color-mercan: #ff9877;
+  --color-mavi: #a9e0ff;
+}
+
+/* Seçilen alanın rengi. bg-vurgu, text-vurgu diye kullanılır. */
+@theme inline {
+  --color-vurgu: var(--vurgu);
+}
+
+:root {
+  --vurgu: #fff280; /* alan seçilmeden önceki renk */
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-black text-white;
+}
+
+@layer components {
+  /* Tüm input ve textarea'ların ortak görünümü */
+  .girdi {
+    @apply w-full border-2 border-neutral-600 bg-neutral-900 px-4 py-2 text-lg text-white transition-colors
+      hover:border-neutral-400 focus:border-vurgu focus:outline-none;
+  }
+
+  .buton {
+    @apply cursor-pointer bg-vurgu px-6 py-3 text-xl font-semibold text-black transition
+      hover:brightness-90 focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-vurgu
+      disabled:cursor-wait disabled:opacity-60;
+  }
+}
