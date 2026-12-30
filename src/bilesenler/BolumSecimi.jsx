@@ -42,7 +42,7 @@ export default function BolumSecimi({ alan, bolum, alanSec, bolumSec }) {
         <div className="grid auto-rows-fr gap-2 sm:grid-cols-2">
           {seciliEgitim?.bolumler.map((secenek) => (
             <label
-              key={secenek}
+              key={secenek.ad}
               className="relative flex min-h-12 cursor-pointer items-center border-2 border-neutral-600
                 bg-neutral-900 px-4 py-1 leading-tight transition-colors hover:border-vurgu
                 has-checked:border-vurgu has-checked:bg-vurgu has-checked:font-medium has-checked:text-black
@@ -53,11 +53,11 @@ export default function BolumSecimi({ alan, bolum, alanSec, bolumSec }) {
                 type="radio"
                 name="bolum"
                 className="absolute inset-0 cursor-pointer opacity-0"
-                checked={bolum === secenek}
-                onChange={() => bolumSec(secenek)}
+                checked={bolum === secenek.ad}
+                onChange={() => bolumSec(secenek.ad)}
                 required
               />
-              {secenek}
+              {secenek.ad}
             </label>
           ))}
         </div>

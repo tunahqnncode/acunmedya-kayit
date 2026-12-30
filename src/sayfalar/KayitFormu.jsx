@@ -3,6 +3,7 @@ import { supabase, BAGLANTI_YOK } from '../supabase'
 import { egitimler } from '../veri/egitimler'
 import FormAlani from '../bilesenler/FormAlani'
 import BolumSecimi from '../bilesenler/BolumSecimi'
+import OdemeOzeti from '../bilesenler/OdemeOzeti'
 import OgrenciKarti from '../bilesenler/OgrenciKarti'
 import RenkSeritleri from '../bilesenler/RenkSeritleri'
 
@@ -90,6 +91,7 @@ export default function KayitFormu() {
             <div role="status">
               <h1 className="text-5xl leading-tight font-semibold break-words lg:text-6xl">Kaydın alındı, {form.ad.trim()}.</h1>
               <p className="mt-3 text-lg text-neutral-300">Seçtiğin bölüm: {form.bolum}</p>
+              <OdemeOzeti bolum={form.bolum} />
               <button className="buton mt-8" onClick={yeniKayitAc}>Yeni kayıt yap</button>
             </div>
           ) : (
