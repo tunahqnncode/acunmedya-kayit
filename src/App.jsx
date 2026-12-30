@@ -1,13 +1,13 @@
 import { Routes, Route } from 'react-router-dom'
-import KayitFormu from './sayfalar/KayitFormu'
-import Kayitlar from './sayfalar/Kayitlar'
+import RegistrationForm from './pages/RegistrationForm'
+import Registrations from './pages/Registrations'
 
-// Hangi adreste hangi sayfanın açılacağını burada belirliyoruz
+// Decides which page opens at which address
 export default function App() {
   return (
     <Routes>
-      <Route path="/" element={<KayitFormu />} />
-      <Route path="/kayitlar" element={<Kayitlar />} />
+      <Route path="/" element={<RegistrationForm />} />
+      <Route path="/kayitlar" element={<Registrations />} />
       <Route path="*" element={<p className="p-10 text-xl">Böyle bir sayfa yok.</p>} />
     </Routes>
   )

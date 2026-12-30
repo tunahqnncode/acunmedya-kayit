@@ -1,4 +1,4 @@
-// clip-path, logo resminin kenarındaki ince açık renkli çizgiyi keser
+// clip-path cuts the thin light line at the edge of the logo image
 export default function Logo({ className }) {
   return (
     <img

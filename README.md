@@ -25,18 +25,18 @@ Form: http://localhost:5173 , kayıtlar: http://localhost:5173/kayitlar
 ## Dosyalar
 
 ```
-supabase/schema.sql              Veritabanı tablosu ve güvenlik kuralları
-src/App.jsx                      Hangi adreste hangi sayfa açılır
-src/supabase.js                  Supabase bağlantısı
-src/veri/egitimler.js            Eğitim listesi ve ücretler
-src/sayfalar/KayitFormu.jsx      Kayıt formu, Supabase'e ekler
-src/sayfalar/Kayitlar.jsx        Giriş kontrolü, sonra tablo
-src/bilesenler/KayitTablosu.jsx  Kayıtları Supabase'den çeker ve listeler
-src/bilesenler/YoneticiGirisi.jsx  Mail ve şifre ile giriş
-src/bilesenler/BolumSecimi.jsx   Alan ve bölüm seçimi
-src/bilesenler/OdemeOzeti.jsx    Kayıt sonrası toplam ücret ve ön ödeme
-src/bilesenler/OgrenciKarti.jsx  Yazdıkça dolan kart
-src/bilesenler/RenkSeritleri.jsx  Arka plandaki renk şeritleri
-src/bilesenler/FormAlani.jsx     Başlık + input
-src/bilesenler/Logo.jsx          Logo
+supabase/schema.sql                   Veritabanı tablosu ve güvenlik kuralları
+src/App.jsx                           Hangi adreste hangi sayfa açılır
+src/supabase.js                       Supabase bağlantısı
+src/data/courses.js                   Eğitim listesi ve ücretler
+src/pages/RegistrationForm.jsx        Kayıt formu, Supabase'e ekler
+src/pages/Registrations.jsx           Giriş kontrolü, sonra tablo
+src/components/RegistrationTable.jsx  Kayıtları Supabase'den çeker ve listeler
+src/components/AdminLogin.jsx         Mail ve şifre ile giriş
+src/components/CourseSelector.jsx     Alan ve bölüm seçimi
+src/components/PaymentSummary.jsx     Kayıt sonrası toplam ücret ve ön ödeme
+src/components/StudentCard.jsx        Yazdıkça dolan kart
+src/components/ColorStripes.jsx       Arka plandaki renk şeritleri
+src/components/FormField.jsx          Başlık + input
+src/components/Logo.jsx               Logo
 ```
